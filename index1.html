@@ -1,0 +1,35 @@
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Palindrome Checker</title>
+    <link rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Palindrome Checker</h1>
+
+        <input type="text" id="word" placeholder="Enter a word">
+
+        <button onclick="
+            let word = document.getElementById('word').value.toLowerCase();
+            let reversed = '';
+
+            for (let i = word.length - 1; i >= 0; i--) {
+                reversed += word[i];
+            }
+
+            if (word.length > 0 && word === reversed) {
+                document.getElementById('result').textContent = 'TRUE - Palindrome!';
+            } else {
+                document.getElementById('result').textContent = 'FALSE - Not Palindrome!';
+            }
+        ">Check</button>
+
+        <h2 id="result"></h2>
+    </div>
+
+</body>
+</html> -->
